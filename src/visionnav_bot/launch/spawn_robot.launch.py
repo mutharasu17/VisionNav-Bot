@@ -71,6 +71,8 @@ def generate_launch_description():
             '/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry',
             '/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
             '/tf_static@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
+            # PHASE 5: LiDAR scan bridge
+            '/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan',
         ],
         parameters=[{'use_sim_time': True}],
         output='screen'
@@ -114,6 +116,15 @@ def generate_launch_description():
         output='screen'
     )
 
+    # PHASE 5: Obstacle Avoidance Node (LiDAR-based safety)
+    obstacle_avoidance_node = Node(
+        package='visionnav_bot',
+        executable='obstacle_avoidance_node',
+        name='obstacle_avoidance_node',
+        output='screen',
+        parameters=[{'use_sim_time': True}]
+    )
+
     # Optional: FastAPI Dashboard Bridge
     # fastapi_bridge = Node(
     #     package='visionnav_bot',
@@ -132,6 +143,7 @@ def generate_launch_description():
         detection_node,
         decision_node,
         visualization_node,
+        obstacle_avoidance_node,
         rviz_node,
         # fastapi_bridge,
     ])

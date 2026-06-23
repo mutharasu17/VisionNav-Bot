@@ -11,6 +11,7 @@ visionnav_bot/dashboard.html
 visionnav_bot/decision_node.py
 visionnav_bot/detection_node.py
 visionnav_bot/fastapi_bridge.py
+visionnav_bot/obstacle_avoidance_node.py
 visionnav_bot/visualization_node.py
 visionnav_bot.egg-info/PKG-INFO
 visionnav_bot.egg-info/SOURCES.txt

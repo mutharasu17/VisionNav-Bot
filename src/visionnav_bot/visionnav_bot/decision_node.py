@@ -37,6 +37,7 @@ from rclpy.node import Node
 from rclpy.qos import QoSProfile, QoSReliabilityPolicy, QoSDurabilityPolicy, QoSHistoryPolicy
 from visionnav_interfaces.msg import TargetOffset
 from geometry_msgs.msg import Twist
+from std_msgs.msg import Bool
 
 
 class DecisionNode(Node):
@@ -59,7 +60,11 @@ class DecisionNode(Node):
         )
         self.cmd_pub = self.create_publisher(Twist, '/cmd_vel', 10)
 
-        # ── PHASE 3: PID gains ───────────────────────────────────────────────
+        # ── PHASE 5: Obstacle avoidance integration ──────────────────────────
+        self.create_subscription(Bool, '/obstacle_detected', self.obstacle_callback, 10)
+        self.create_subscription(Twist, '/avoidance_cmd_vel', self.avoidance_callback, 10)
+        self._obstacle_detected = False
+        self._avoidance_cmd = Twist()
         self.Kp = 1.0            # proportional gain
         self.Ki = 0.1            # integral gain
         self.Kd = 0.05           # derivative gain
@@ -201,17 +206,34 @@ class DecisionNode(Node):
             linear_x = self.creep_speed
 
         # ── Publish ──────────────────────────────────────────────────────────
-        twist = Twist()
-        twist.linear.x = linear_x
-        twist.angular.z = angular_z
+        # PHASE 5: Obstacle override — if obstacle detected, use avoidance cmd
+        if self._obstacle_detected:
+            twist = self._avoidance_cmd
+            self.get_logger().warn(
+                f'[AVOIDANCE] Obstacle detected — overriding PID. '
+                f'lin={twist.linear.x:.3f} ang={twist.angular.z:.3f}'
+            )
+        else:
+            twist = Twist()
+            twist.linear.x = linear_x
+            twist.angular.z = angular_z
         self.cmd_pub.publish(twist)
 
         self.get_logger().debug(
             f'[TRACKING] offset={offset:.3f} dist={distance:.2f}m → '
-            f'lin={linear_x:.3f} ang={angular_z:.3f} '
+            f'lin={twist.linear.x:.3f} ang={twist.angular.z:.3f} '
             f'(P={self.Kp*offset:.3f} I={self._integral:.3f} '
             f'D={self.Kd*(offset-self._prev_error)/dt:.3f})'
         )
+
+    # ─────────────────────────────────────────────────────────────────────────
+    def obstacle_callback(self, msg: Bool):
+        """PHASE 5: Receive obstacle detection status from avoidance node."""
+        self._obstacle_detected = msg.data
+
+    def avoidance_callback(self, msg: Twist):
+        """PHASE 5: Receive avoidance steering command from avoidance node."""
+        self._avoidance_cmd = msg
 
     # ─────────────────────────────────────────────────────────────────────────
     def check_timeout(self):
@@ -249,12 +271,14 @@ class DecisionNode(Node):
         """Periodic diagnostics."""
         mode_str = self._mode
         dist_str = f'{self._last_distance:.2f}m' if self._last_distance != float('inf') else 'N/A'
+        obstacle_str = 'AVOIDING' if self._obstacle_detected else 'CLEAR'
         self.get_logger().info(
             f'[DecisionNode] Mode={mode_str} | '
             f'Messages in last 5 s: {self._msg_count} | '
             f'Last offset: {self._last_offset:.3f} | '
             f'Last distance: {dist_str} | '
-            f'PID output: {self._last_pid_output:.3f} rad/s'
+            f'PID output: {self._last_pid_output:.3f} rad/s | '
+            f'Obstacle: {obstacle_str}'
         )
         self._msg_count = 0
 

@@ -32,6 +32,7 @@ setup(
             'detection_node = visionnav_bot.detection_node:main',
             'decision_node = visionnav_bot.decision_node:main',
             'visualization_node = visionnav_bot.visualization_node:main',
+            'obstacle_avoidance_node = visionnav_bot.obstacle_avoidance_node:main',
             'fastapi_bridge = visionnav_bot.fastapi_bridge:main',
         ],
     },
