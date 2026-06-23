@@ -1,0 +1,54 @@
+[0.000000] (-) TimerEvent: {}
+[0.000180] (-) JobUnselected: {'identifier': 'visionnav_interfaces'}
+[0.001088] (visionnav_bot) JobQueued: {'identifier': 'visionnav_bot', 'dependencies': OrderedDict({'visionnav_interfaces': '/workspace/install/visionnav_interfaces'})}
+[0.001239] (visionnav_bot) JobStarted: {'identifier': 'visionnav_bot'}
+[0.100374] (-) TimerEvent: {}
+[0.206581] (-) TimerEvent: {}
+[0.308908] (-) TimerEvent: {}
+[0.409897] (-) TimerEvent: {}
+[0.510898] (-) TimerEvent: {}
+[0.607925] (visionnav_bot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/build/visionnav_bot/build', '--no-deps', 'symlink_data'], 'cwd': '/workspace/build/visionnav_bot', 'env': {'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'be3abfc97bfb', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/install/visionnav_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/workspace/install/visionnav_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/visionnav_bot', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/build/visionnav_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/visionnav_bot/lib/python3.12/site-packages:/workspace/install/visionnav_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/install/visionnav_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[0.611763] (-) TimerEvent: {}
+[0.711908] (-) TimerEvent: {}
+[0.812916] (-) TimerEvent: {}
+[0.836469] (visionnav_bot) StdoutLine: {'line': b'running develop\n'}
+[0.913893] (-) TimerEvent: {}
+[0.914303] (visionnav_bot) StdoutLine: {'line': b'running egg_info\n'}
+[0.914790] (visionnav_bot) StdoutLine: {'line': b'creating visionnav_bot.egg-info\n'}
+[0.922518] (visionnav_bot) StdoutLine: {'line': b'writing visionnav_bot.egg-info/PKG-INFO\n'}
+[0.923163] (visionnav_bot) StdoutLine: {'line': b'writing dependency_links to visionnav_bot.egg-info/dependency_links.txt\n'}
+[0.923657] (visionnav_bot) StdoutLine: {'line': b'writing entry points to visionnav_bot.egg-info/entry_points.txt\n'}
+[0.924108] (visionnav_bot) StdoutLine: {'line': b'writing requirements to visionnav_bot.egg-info/requires.txt\n'}
+[0.924481] (visionnav_bot) StdoutLine: {'line': b'writing top-level names to visionnav_bot.egg-info/top_level.txt\n'}
+[0.924786] (visionnav_bot) StdoutLine: {'line': b"writing manifest file 'visionnav_bot.egg-info/SOURCES.txt'\n"}
+[0.943855] (visionnav_bot) StdoutLine: {'line': b"reading manifest file 'visionnav_bot.egg-info/SOURCES.txt'\n"}
+[0.945126] (visionnav_bot) StdoutLine: {'line': b"writing manifest file 'visionnav_bot.egg-info/SOURCES.txt'\n"}
+[0.953705] (visionnav_bot) StdoutLine: {'line': b'running build_ext\n'}
+[0.953987] (visionnav_bot) StdoutLine: {'line': b'Creating /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav-bot.egg-link (link to .)\n'}
+[0.954848] (visionnav_bot) StdoutLine: {'line': b'Installing decision_node script to /workspace/install/visionnav_bot/lib/visionnav_bot\n'}
+[0.955477] (visionnav_bot) StdoutLine: {'line': b'Installing detection_node script to /workspace/install/visionnav_bot/lib/visionnav_bot\n'}
+[0.955934] (visionnav_bot) StdoutLine: {'line': b'Installing fastapi_bridge script to /workspace/install/visionnav_bot/lib/visionnav_bot\n'}
+[0.956339] (visionnav_bot) StdoutLine: {'line': b'Installing obstacle_avoidance_node script to /workspace/install/visionnav_bot/lib/visionnav_bot\n'}
+[0.956850] (visionnav_bot) StdoutLine: {'line': b'Installing visualization_node script to /workspace/install/visionnav_bot/lib/visionnav_bot\n'}
+[0.957576] (visionnav_bot) StdoutLine: {'line': b'\n'}
+[0.957913] (visionnav_bot) StdoutLine: {'line': b'Installed /workspace/build/visionnav_bot\n'}
+[0.958286] (visionnav_bot) StdoutLine: {'line': b'running symlink_data\n'}
+[0.958584] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/ament_index\n'}
+[0.958873] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/ament_index/resource_index\n'}
+[0.959152] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/ament_index/resource_index/packages\n'}
+[0.959468] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/resource/visionnav_bot -> /workspace/install/visionnav_bot/share/ament_index/resource_index/packages\n'}
+[0.959759] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/package.xml -> /workspace/install/visionnav_bot/share/visionnav_bot\n'}
+[0.959988] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/visionnav_bot/launch\n'}
+[0.960413] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/launch/slam.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch\n'}
+[0.960793] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/launch/rviz.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch\n'}
+[0.961100] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/launch/spawn_robot.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch\n'}
+[0.961514] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/visionnav_bot/urdf\n'}
+[0.961747] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/urdf/visionnav_bot.urdf -> /workspace/install/visionnav_bot/share/visionnav_bot/urdf\n'}
+[0.962067] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/visionnav_bot/worlds\n'}
+[0.962495] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/worlds/test_world.sdf -> /workspace/install/visionnav_bot/share/visionnav_bot/worlds\n'}
+[0.968022] (visionnav_bot) StdoutLine: {'line': b'creating /workspace/install/visionnav_bot/share/visionnav_bot/config\n'}
+[0.968249] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/config/visionnav.rviz -> /workspace/install/visionnav_bot/share/visionnav_bot/config\n'}
+[0.968389] (visionnav_bot) StdoutLine: {'line': b'symbolically linking /workspace/build/visionnav_bot/config/slam_toolbox.yaml -> /workspace/install/visionnav_bot/share/visionnav_bot/config\n'}
+[0.981276] (visionnav_bot) CommandEnded: {'returncode': 0}
+[0.993953] (visionnav_bot) JobEnded: {'identifier': 'visionnav_bot', 'rc': 0}
+[0.995236] (-) EventReactorShutdown: {}

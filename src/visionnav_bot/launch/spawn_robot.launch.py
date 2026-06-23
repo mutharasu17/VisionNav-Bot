@@ -134,6 +134,20 @@ def generate_launch_description():
     #     parameters=[{'use_sim_time': True}]
     # )
 
+    # PHASE 6: SLAM Toolbox (online synchronous mapping)
+    slam_node = Node(
+        package='slam_toolbox',
+        executable='sync_slam_toolbox_node',
+        name='slam_toolbox',
+        output='screen',
+        parameters=[
+            os.path.join(pkg_visionnav, 'config', 'slam_toolbox.yaml'),
+            {'use_sim_time': True},
+            {'mode': 'mapping'},
+        ],
+        remappings=[('/scan', '/scan')],
+    )
+
     return LaunchDescription([
         rviz_arg,
         robot_state_publisher_node,
@@ -144,6 +158,7 @@ def generate_launch_description():
         decision_node,
         visualization_node,
         obstacle_avoidance_node,
+        slam_node,
         rviz_node,
         # fastapi_bridge,
     ])
