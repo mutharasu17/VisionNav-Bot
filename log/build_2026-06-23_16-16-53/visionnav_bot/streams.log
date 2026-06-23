@@ -1,0 +1,41 @@
+[0.667s] Invoking command in '/workspace/build/visionnav_bot': AMENT_PREFIX_PATH=/workspace/install/visionnav_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspace/install/visionnav_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspace/install/visionnav_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspace/build/visionnav_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/visionnav_bot/lib/python3.12/site-packages:/workspace/install/visionnav_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/build/visionnav_bot/build --no-deps symlink_data
+[0.890s] running develop
+[0.968s] running egg_info
+[0.968s] creating visionnav_bot.egg-info
+[0.976s] writing visionnav_bot.egg-info/PKG-INFO
+[0.977s] writing dependency_links to visionnav_bot.egg-info/dependency_links.txt
+[0.977s] writing entry points to visionnav_bot.egg-info/entry_points.txt
+[0.978s] writing requirements to visionnav_bot.egg-info/requires.txt
+[0.978s] writing top-level names to visionnav_bot.egg-info/top_level.txt
+[0.978s] writing manifest file 'visionnav_bot.egg-info/SOURCES.txt'
+[0.998s] reading manifest file 'visionnav_bot.egg-info/SOURCES.txt'
+[0.999s] writing manifest file 'visionnav_bot.egg-info/SOURCES.txt'
+[1.007s] running build_ext
+[1.009s] Creating /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav-bot.egg-link (link to .)
+[1.010s] Installing decision_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[1.011s] Installing detection_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[1.011s] Installing fastapi_bridge script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[1.012s] Installing obstacle_avoidance_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[1.012s] Installing visualization_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[1.013s] 
+[1.013s] Installed /workspace/build/visionnav_bot
+[1.013s] running symlink_data
+[1.014s] creating /workspace/install/visionnav_bot/share/ament_index
+[1.014s] creating /workspace/install/visionnav_bot/share/ament_index/resource_index
+[1.014s] creating /workspace/install/visionnav_bot/share/ament_index/resource_index/packages
+[1.015s] symbolically linking /workspace/build/visionnav_bot/resource/visionnav_bot -> /workspace/install/visionnav_bot/share/ament_index/resource_index/packages
+[1.015s] symbolically linking /workspace/build/visionnav_bot/package.xml -> /workspace/install/visionnav_bot/share/visionnav_bot
+[1.015s] creating /workspace/install/visionnav_bot/share/visionnav_bot/launch
+[1.016s] symbolically linking /workspace/build/visionnav_bot/launch/nav2.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch
+[1.016s] symbolically linking /workspace/build/visionnav_bot/launch/slam.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch
+[1.016s] symbolically linking /workspace/build/visionnav_bot/launch/rviz.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch
+[1.017s] symbolically linking /workspace/build/visionnav_bot/launch/spawn_robot.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch
+[1.017s] creating /workspace/install/visionnav_bot/share/visionnav_bot/urdf
+[1.017s] symbolically linking /workspace/build/visionnav_bot/urdf/visionnav_bot.urdf -> /workspace/install/visionnav_bot/share/visionnav_bot/urdf
+[1.019s] creating /workspace/install/visionnav_bot/share/visionnav_bot/worlds
+[1.020s] symbolically linking /workspace/build/visionnav_bot/worlds/test_world.sdf -> /workspace/install/visionnav_bot/share/visionnav_bot/worlds
+[1.021s] creating /workspace/install/visionnav_bot/share/visionnav_bot/config
+[1.021s] symbolically linking /workspace/build/visionnav_bot/config/visionnav.rviz -> /workspace/install/visionnav_bot/share/visionnav_bot/config
+[1.021s] symbolically linking /workspace/build/visionnav_bot/config/slam_toolbox.yaml -> /workspace/install/visionnav_bot/share/visionnav_bot/config
+[1.021s] symbolically linking /workspace/build/visionnav_bot/config/nav2_params.yaml -> /workspace/install/visionnav_bot/share/visionnav_bot/config
+[1.036s] Invoked command in '/workspace/build/visionnav_bot' returned '0': AMENT_PREFIX_PATH=/workspace/install/visionnav_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspace/install/visionnav_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspace/install/visionnav_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspace/build/visionnav_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/visionnav_bot/lib/python3.12/site-packages:/workspace/install/visionnav_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/build/visionnav_bot/build --no-deps symlink_data

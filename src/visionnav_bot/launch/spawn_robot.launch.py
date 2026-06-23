@@ -148,6 +148,13 @@ def generate_launch_description():
         remappings=[('/scan', '/scan')],
     )
 
+    # PHASE 7: Navigation2 (AMCL + Planner + Controller + BT Navigator)
+    nav2_node = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(pkg_visionnav, 'launch', 'nav2.launch.py')
+        )
+    )
+
     return LaunchDescription([
         rviz_arg,
         robot_state_publisher_node,
@@ -159,6 +166,7 @@ def generate_launch_description():
         visualization_node,
         obstacle_avoidance_node,
         slam_node,
+        nav2_node,
         rviz_node,
         # fastapi_bridge,
     ])
