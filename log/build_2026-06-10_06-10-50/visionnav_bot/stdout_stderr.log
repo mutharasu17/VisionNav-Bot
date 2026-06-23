@@ -1,0 +1,49 @@
+running egg_info
+creating ../../build/visionnav_bot/visionnav_bot.egg-info
+writing ../../build/visionnav_bot/visionnav_bot.egg-info/PKG-INFO
+writing dependency_links to ../../build/visionnav_bot/visionnav_bot.egg-info/dependency_links.txt
+writing entry points to ../../build/visionnav_bot/visionnav_bot.egg-info/entry_points.txt
+writing requirements to ../../build/visionnav_bot/visionnav_bot.egg-info/requires.txt
+writing top-level names to ../../build/visionnav_bot/visionnav_bot.egg-info/top_level.txt
+writing manifest file '../../build/visionnav_bot/visionnav_bot.egg-info/SOURCES.txt'
+reading manifest file '../../build/visionnav_bot/visionnav_bot.egg-info/SOURCES.txt'
+writing manifest file '../../build/visionnav_bot/visionnav_bot.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspace/build/visionnav_bot/build
+creating /workspace/build/visionnav_bot/build/lib
+creating /workspace/build/visionnav_bot/build/lib/visionnav_bot
+copying visionnav_bot/fastapi_bridge.py -> /workspace/build/visionnav_bot/build/lib/visionnav_bot
+copying visionnav_bot/__init__.py -> /workspace/build/visionnav_bot/build/lib/visionnav_bot
+copying visionnav_bot/decision_node.py -> /workspace/build/visionnav_bot/build/lib/visionnav_bot
+copying visionnav_bot/detection_node.py -> /workspace/build/visionnav_bot/build/lib/visionnav_bot
+copying visionnav_bot/dashboard.html -> /workspace/build/visionnav_bot/build/lib/visionnav_bot
+running install
+running install_lib
+creating /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot
+copying /workspace/build/visionnav_bot/build/lib/visionnav_bot/fastapi_bridge.py -> /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot
+copying /workspace/build/visionnav_bot/build/lib/visionnav_bot/__init__.py -> /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot
+copying /workspace/build/visionnav_bot/build/lib/visionnav_bot/dashboard.html -> /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot
+copying /workspace/build/visionnav_bot/build/lib/visionnav_bot/decision_node.py -> /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot
+copying /workspace/build/visionnav_bot/build/lib/visionnav_bot/detection_node.py -> /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot
+byte-compiling /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot/fastapi_bridge.py to fastapi_bridge.cpython-312.pyc
+byte-compiling /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot/decision_node.py to decision_node.cpython-312.pyc
+byte-compiling /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot/detection_node.py to detection_node.cpython-312.pyc
+running install_data
+creating /workspace/install/visionnav_bot/share/ament_index
+creating /workspace/install/visionnav_bot/share/ament_index/resource_index
+creating /workspace/install/visionnav_bot/share/ament_index/resource_index/packages
+copying resource/visionnav_bot -> /workspace/install/visionnav_bot/share/ament_index/resource_index/packages
+copying package.xml -> /workspace/install/visionnav_bot/share/visionnav_bot
+creating /workspace/install/visionnav_bot/share/visionnav_bot/launch
+copying launch/spawn_robot.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch
+creating /workspace/install/visionnav_bot/share/visionnav_bot/urdf
+copying urdf/visionnav_bot.urdf -> /workspace/install/visionnav_bot/share/visionnav_bot/urdf
+running install_egg_info
+Copying ../../build/visionnav_bot/visionnav_bot.egg-info to /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot-0.0.0-py3.12.egg-info
+running install_scripts
+Installing decision_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+Installing detection_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+Installing fastapi_bridge script to /workspace/install/visionnav_bot/lib/visionnav_bot
+writing list of installed files to '/workspace/build/visionnav_bot/install.log'

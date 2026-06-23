@@ -1,0 +1,5 @@
+[console_scripts]
+decision_node = visionnav_bot.decision_node:main
+detection_node = visionnav_bot.detection_node:main
+fastapi_bridge = visionnav_bot.fastapi_bridge:main
+visualization_node = visionnav_bot.visualization_node:main

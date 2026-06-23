@@ -1,0 +1,11 @@
+{
+  "package_name": "visionnav_interfaces",
+  "output_dir": "/workspace/build/visionnav_interfaces/rosidl_generator_type_description/visionnav_interfaces",
+  "idl_tuples": [
+    "/workspace/build/visionnav_interfaces/rosidl_adapter/visionnav_interfaces:msg/TargetOffset.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

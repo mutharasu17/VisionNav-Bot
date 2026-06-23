@@ -1,0 +1,1 @@
+/workspace/build/visionnav_interfaces/ament_cmake_core/visionnav_interfacesConfig-version.cmake

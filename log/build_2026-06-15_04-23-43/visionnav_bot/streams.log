@@ -1,0 +1,23 @@
+[0.678s] Invoking command in '/workspace/src/visionnav_bot': AMENT_PREFIX_PATH=/workspace/install/visionnav_interfaces CMAKE_PREFIX_PATH=/workspace/install/visionnav_interfaces LD_LIBRARY_PATH=/workspace/install/visionnav_interfaces/lib PYTHONPATH=/workspace/build/visionnav_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/visionnav_bot/lib/python3.12/site-packages:/workspace/install/visionnav_interfaces/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/visionnav_bot build --build-base /workspace/build/visionnav_bot/build install --record /workspace/build/visionnav_bot/install.log --single-version-externally-managed install_data
+[0.867s] running egg_info
+[0.872s] writing ../../build/visionnav_bot/visionnav_bot.egg-info/PKG-INFO
+[0.873s] writing dependency_links to ../../build/visionnav_bot/visionnav_bot.egg-info/dependency_links.txt
+[0.873s] writing entry points to ../../build/visionnav_bot/visionnav_bot.egg-info/entry_points.txt
+[0.874s] writing requirements to ../../build/visionnav_bot/visionnav_bot.egg-info/requires.txt
+[0.874s] writing top-level names to ../../build/visionnav_bot/visionnav_bot.egg-info/top_level.txt
+[0.887s] reading manifest file '../../build/visionnav_bot/visionnav_bot.egg-info/SOURCES.txt'
+[0.888s] writing manifest file '../../build/visionnav_bot/visionnav_bot.egg-info/SOURCES.txt'
+[0.889s] running build
+[0.889s] running build_py
+[0.895s] running install
+[0.899s] running install_lib
+[0.904s] running install_data
+[0.904s] running install_egg_info
+[0.910s] removing '/workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot-0.0.0-py3.12.egg-info' (and everything under it)
+[0.911s] Copying ../../build/visionnav_bot/visionnav_bot.egg-info to /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav_bot-0.0.0-py3.12.egg-info
+[0.916s] running install_scripts
+[0.971s] Installing decision_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[0.972s] Installing detection_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[0.972s] Installing fastapi_bridge script to /workspace/install/visionnav_bot/lib/visionnav_bot
+[0.975s] writing list of installed files to '/workspace/build/visionnav_bot/install.log'
+[0.991s] Invoked command in '/workspace/src/visionnav_bot' returned '0': AMENT_PREFIX_PATH=/workspace/install/visionnav_interfaces CMAKE_PREFIX_PATH=/workspace/install/visionnav_interfaces LD_LIBRARY_PATH=/workspace/install/visionnav_interfaces/lib PYTHONPATH=/workspace/build/visionnav_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/visionnav_bot/lib/python3.12/site-packages:/workspace/install/visionnav_interfaces/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/visionnav_bot build --build-base /workspace/build/visionnav_bot/build install --record /workspace/build/visionnav_bot/install.log --single-version-externally-managed install_data

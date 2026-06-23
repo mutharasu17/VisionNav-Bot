@@ -1,0 +1,4 @@
+source;share/visionnav_interfaces/local_setup.bash
+source;share/visionnav_interfaces/local_setup.dsv
+source;share/visionnav_interfaces/local_setup.sh
+source;share/visionnav_interfaces/local_setup.zsh

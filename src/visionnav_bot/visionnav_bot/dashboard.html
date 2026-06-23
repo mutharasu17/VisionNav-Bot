@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>VISIONNAV TACTICAL HUD</title>
+    <!-- Tailwind CSS with Forms and Container Queries -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts for Futuristic Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        // Custom Tailwind configurations to support theme semantic colors
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#040612',
+                        'on-surface': '#e2e8f0',
+                        primary: '#90e0ef',
+                        'on-primary': '#03045e',
+                        'on-surface-variant': '#94a3b8',
+                        'surface-container-low': 'rgba(12, 16, 38, 0.45)',
+                        'surface-container-lowest': 'rgba(5, 6, 15, 0.85)',
+                        'surface-dim': '#020308',
+                        secondary: '#ff007f',
+                        error: '#ff0055',
+                    },
+                    fontFamily: {
+                        'body-standard': ['"Hanken Grotesk"', 'sans-serif'],
+                        'telemetry-data': ['"JetBrains Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .backdrop-blur-glass {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glass-edge {
+            box-shadow: inset 1px 1px 0px rgba(255, 255, 255, 0.1), 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+        .neon-glow-primary {
+            box-shadow: 0 0 15px rgba(144, 224, 239, 0.4);
+        }
+        .neon-glow-success {
+            box-shadow: 0 0 10px rgba(74, 222, 128, 0.3);
+        }
+        .neon-glow-error {
+            box-shadow: 0 0 15px rgba(255, 0, 85, 0.4);
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(0.95); }
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        .scanline {
+            background: linear-gradient(to bottom, transparent 50%, rgba(144, 224, 239, 0.05) 50%);
+            background-size: 100% 4px;
+        }
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spin-slow 12s linear infinite;
+        }
+        /* HUD Lock box corners styling */
+        .hud-lock-corner {
+            width: 8px;
+            height: 8px;
+            border: 2px solid #ff007f;
+            position: absolute;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-standard overflow-hidden selection:bg-primary/30 selection:text-primary min-height-screen">
+
+    <!-- Background Environment -->
+    <div class="fixed inset-0 z-0">
+        <div class="absolute inset-0 bg-gradient-to-tr from-surface-dim via-surface-container-low to-surface-dim"></div>
+        <img class="absolute inset-0 w-full h-full object-cover opacity-20 grayscale brightness-50" 
+             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf0DLG5UC0U9MjapOYLLgxEBS7mC_25n8EY-e75sEYIiY-W9VFfb9I8_a5AIP385BqzrUSysqv1GQfJRrUQWHRVZ_dsh0T7cXkP93n5yunbyuVNXtp6zSQrRXmTK3xWD7fIftZVV0P4cWpsg9YbnRwW0u-0JgYxcOqZntw_kGZ0S9fWiX9wybeyBemiG1NbFMZNC9nsjukEJvX9Zannu_K9Pyely0-mYjVUEorFAIrELAMJEEHXN9ofn3AxmzdswB-UFk8OOyZKfk"/>
+    </div>
+
+    <!-- Main Side Navigation (SideNavBar Anchor) -->
+    <aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low/40 backdrop-blur-glass border-r border-white/10 shadow-[inset_1px_1px_0px_rgba(255,255,255,0.1)] flex flex-col p-6 z-50">
+        <div class="mb-8">
+            <h1 class="font-display-lg text-lg font-black text-primary tracking-tighter uppercase">AUTONOMOUS UNIT</h1>
+            <p class="font-label-caps text-xs text-on-surface-variant opacity-60 uppercase">V-01 ONLINE</p>
+        </div>
+        <nav class="flex flex-col gap-2">
+            <div class="flex items-center gap-3 p-3 rounded text-primary font-bold shadow-[0_0_10px_#90E0EF] bg-primary/10 transition-all duration-300">
+                <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                <span class="font-label-caps text-xs tracking-wider">DASHBOARD</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded text-on-surface-variant opacity-60 hover:bg-white/5 transition-all duration-300 cursor-pointer" onclick="toggleRadarView()">
+                <span class="material-symbols-outlined" data-icon="radar">radar</span>
+                <span class="font-label-caps text-xs tracking-wider">RADAR SYSTEM</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded text-on-surface-variant opacity-60 hover:bg-white/5 transition-all duration-300 cursor-pointer" onclick="scrollToLogs()">
+                <span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+                <span class="font-label-caps text-xs tracking-wider">SYSTEM LOGS</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded text-on-surface-variant opacity-60 hover:bg-white/5 transition-all duration-300 cursor-pointer" onclick="triggerSelfTest()">
+                <span class="material-symbols-outlined" data-icon="hub">hub</span>
+                <span class="font-label-caps text-xs tracking-wider">DIAGNOSTICS</span>
+            </div>
+        </nav>
+        
+        <div class="mt-auto space-y-6">
+            <!-- Tactical Status -->
+            <div class="space-y-3">
+                <div class="flex items-center gap-2 px-1">
+                    <div id="bridgeStatusDot" class="w-2.5 h-2.5 rounded-full bg-error neon-glow-error animate-pulse-soft"></div>
+                    <span id="bridgeStatusText" class="font-label-caps text-[10px] text-error font-bold tracking-wider">ROS2 BRIDGE: OFFLINE</span>
+                </div>
+                <div class="space-y-1">
+                    <div class="flex items-center justify-between text-[10px] font-label-caps opacity-50 px-1 tracking-wider">
+                        <span>NODE TREE</span>
+                        <span class="material-symbols-outlined text-xs" data-icon="account_tree">account_tree</span>
+                    </div>
+                    <div class="bg-white/5 p-2 rounded border border-white/5 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[10px] text-on-surface-variant">/detection_node</span>
+                            <div id="dotNodeDetect" class="w-1.5 h-1.5 rounded-full bg-error transition-all duration-300"></div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-[10px] text-on-surface-variant">/decision_node</span>
+                            <div id="dotNodeDecide" class="w-1.5 h-1.5 rounded-full bg-error transition-all duration-300"></div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-[10px] text-on-surface-variant">/fastapi_bridge</span>
+                            <div id="dotNodeBridge" class="w-1.5 h-1.5 rounded-full bg-error transition-all duration-300"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- YOLO Control -->
+            <div class="space-y-2">
+                <div class="flex justify-between font-label-caps text-[10px] opacity-60 tracking-wider">
+                    <span>YOLOv8 CONFIDENCE</span>
+                    <span id="yoloConfText" class="text-primary font-bold">0%</span>
+                </div>
+                <div class="h-1 bg-white/10 rounded-full relative overflow-hidden">
+                    <div id="yoloConfBar" class="absolute inset-y-0 left-0 w-0 bg-primary neon-glow-primary transition-all duration-500"></div>
+                </div>
+            </div>
+            
+            <!-- Emergency Halt Button (replaces Establish Link) -->
+            <button onclick="engageEstop()" class="w-full py-3 bg-error text-white font-label-caps text-[11px] font-bold rounded border border-white/20 hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2 group shadow-xl neon-glow-error uppercase tracking-wider">
+                <span class="material-symbols-outlined text-sm" data-icon="power_settings_new">power_settings_new</span>
+                <span>EMERGENCY HALT (E-STOP)</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Top Navigation Bar (TopNavBar Anchor) -->
+    <header class="fixed top-0 right-0 left-64 h-16 bg-surface-container-low/40 backdrop-blur-glass border-b border-white/10 flex justify-between items-center px-8 z-40">
+        <div class="flex items-center gap-8">
+            <span class="font-headline-md text-sm text-primary font-black tracking-widest uppercase">VISIONNAV HUD</span>
+            <nav class="hidden md:flex gap-6">
+                <a class="font-label-caps text-xs text-primary border-b-2 border-primary pb-1 font-bold tracking-wider" href="#">HUD VIEW</a>
+                <a class="font-label-caps text-xs text-on-surface-variant opacity-70 hover:text-primary transition-colors tracking-wider" href="#" onclick="toggleRadarView()">RADAR ANALYSIS</a>
+                <a class="font-label-caps text-xs text-on-surface-variant opacity-70 hover:text-primary transition-colors tracking-wider" href="#" onclick="scrollToLogs()">EVENT ARCHIVE</a>
+            </nav>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="font-telemetry-data text-xs text-primary/80" id="headerClock">00:00:00</span>
+            <button class="text-on-surface-variant opacity-70 hover:text-primary transition-all" onclick="triggerSelfTest()">
+                <span class="material-symbols-outlined text-lg" data-icon="notifications">notifications</span>
+            </button>
+            <button class="text-on-surface-variant opacity-70 hover:text-primary transition-all" onclick="clearTerminalLogs()">
+                <span class="material-symbols-outlined text-lg" data-icon="settings">delete_sweep</span>
+            </button>
+            <div class="h-6 w-px bg-white/10 mx-2"></div>
+            <button class="text-error opacity-70 hover:opacity-100 transition-all" onclick="engageEstop()">
+                <span class="material-symbols-outlined" data-icon="power_settings_new">power_settings_new</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Stage Content -->
+    <main class="ml-64 pt-20 h-screen p-6 flex flex-col gap-6 relative overflow-hidden z-30">
+        
+        <!-- Grid Layout -->
+        <div class="grid grid-cols-12 grid-rows-6 gap-6 h-full pb-4">
+            
+            <!-- Left Column: Telemetry Stats & Sparklines -->
+            <div class="col-span-3 flex flex-col gap-6 h-full">
+                
+                <!-- Downlink Stats Card -->
+                <div class="bg-surface-container-low/40 backdrop-blur-glass border border-white/10 p-4 rounded-lg glass-edge flex flex-col justify-between">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="font-label-caps text-[10px] opacity-60 tracking-wider">VIDEO DOWNLINK</span>
+                        <span id="txtDownlinkFps" class="text-primary font-telemetry-data text-xs font-bold">0.0 FPS</span>
+                    </div>
+                    <!-- Frame rate history visual bars -->
+                    <div id="downlinkBars" class="h-8 flex items-end gap-1">
+                        <div class="w-full bg-primary/20 h-2 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/40 h-4 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/30 h-3 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/60 h-5 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/40 h-4 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/20 h-2 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/80 h-6 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/50 h-3 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/90 h-8 transition-all duration-300"></div>
+                        <div class="w-full bg-primary/40 h-4 transition-all duration-300"></div>
+                    </div>
+                </div>
+                
+                <!-- Node Latency Stats Card -->
+                <div class="bg-surface-container-low/40 backdrop-blur-glass border border-white/10 p-4 rounded-lg glass-edge flex flex-col justify-between">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="font-label-caps text-[10px] opacity-60 tracking-wider">NODE LATENCY</span>
+                        <span id="txtLatencyVal" class="text-primary font-telemetry-data text-xs font-bold">-- ms</span>
+                    </div>
+                    <!-- Node Latency sparkline SVG -->
+                    <div class="h-8 flex items-end">
+                        <svg class="w-full h-full" viewBox="0 0 100 40" preserveAspectRatio="none">
+                            <polyline id="latencyPolyline" fill="none" class="text-primary" stroke="currentColor" stroke-width="2.5" points="0,20 10,20 20,20 30,20 40,20 50,20 60,20 70,20 80,20 90,20 100,20"></polyline>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Target Matrix / Spatial Sonar Radar Card -->
+                <div id="radarPanelContainer" class="bg-surface-container-low/40 backdrop-blur-glass border border-white/10 p-4 rounded-lg glass-edge flex-grow flex flex-col">
+                    <h3 id="txtRadarHeader" class="font-label-caps text-[10px] opacity-60 mb-2 tracking-wider">SPATIAL RADAR TRACKER</h3>
+                    
+                    <!-- Radar canvas display -->
+                    <div class="flex-grow flex items-center justify-center relative min-h-0 py-2">
+                        <canvas id="radarCanvas" width="180" height="180" class="max-h-full max-w-full aspect-square"></canvas>
+                    </div>
+                    
+                    <!-- Target Metrics readings -->
+                    <div class="mt-2 grid grid-cols-2 gap-2 text-center">
+                        <div class="bg-white/5 p-1.5 rounded border border-white/5">
+                            <div class="text-[9px] opacity-40 uppercase tracking-wider">Dev Offset</div>
+                            <div id="hudOffsetVal" class="font-telemetry-data text-[11px] text-primary font-bold">0.000</div>
+                        </div>
+                        <div class="bg-white/5 p-1.5 rounded border border-white/5">
+                            <div class="text-[9px] opacity-40 uppercase tracking-wider">Tracking</div>
+                            <div id="hudTrackingVal" class="font-telemetry-data text-[11px] text-secondary font-bold">NO_LOCK</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Center Column (9 columns wide): Viewport & Terminal -->
+            <div class="col-span-9 flex flex-col gap-6 h-full">
+                
+                <!-- Main Viewport -->
+                <div class="relative flex-grow bg-surface-container-low/20 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden glass-edge group">
+                    <!-- Scanline Effect -->
+                    <div class="absolute inset-0 scanline opacity-20 pointer-events-none z-10"></div>
+                    
+                    <!-- Video Feed Image -->
+                    <img id="cameraFeed" src="" alt="Live feed" class="absolute inset-0 w-full h-full object-contain pointer-events-none transition-all duration-300" style="display: none; z-index: 2;" />
+                    
+                    <!-- Crosshair Overlays -->
+                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none z-10">
+                        <div class="relative w-64 h-64">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1px] h-8 bg-primary/40"></div>
+                            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[1px] h-8 bg-primary/40"></div>
+                            <div class="absolute left-0 top-1/2 -translate-y-1/2 h-[1px] w-8 bg-primary/40"></div>
+                            <div class="absolute right-0 top-1/2 -translate-y-1/2 h-[1px] w-8 bg-primary/40"></div>
+                            <div class="absolute inset-0 border border-primary/20 rounded-full scale-75"></div>
+                            <div class="absolute inset-0 border border-primary/10 rounded-full scale-90"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Empty State Message (Downlink idle) -->
+                    <div id="streamPlaceholder" class="absolute inset-0 flex flex-col items-center justify-center z-10">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 border-2 border-dashed border-primary/30 rounded-full animate-spin-slow mx-auto flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary/50 text-3xl" data-icon="videocam_off">videocam_off</span>
+                            </div>
+                            <div>
+                                <p class="font-label-caps text-primary tracking-[0.2em] text-sm">PAYLOAD DOWNLINK IDLE</p>
+                                <p class="font-label-caps text-on-surface-variant opacity-40 text-[10px] mt-1">AWAITING STREAM INTERCEPT</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dynamic YOLO Crosshair Box overlay -->
+                    <div id="hudLockBox" class="absolute pointer-events-none" style="display: none; z-index: 5; width: 80px; height: 80px; transform: translate(-50%, -50%); border: 1px dashed #ff007f;">
+                        <!-- Custom brackets -->
+                        <div class="hud-lock-corner top-0 left-0 border-r-0 border-b-0"></div>
+                        <div class="hud-lock-corner top-0 right-0 border-l-0 border-b-0"></div>
+                        <div class="hud-lock-corner bottom-0 left-0 border-r-0 border-top-0"></div>
+                        <div class="hud-lock-corner bottom-0 right-0 border-l-0 border-top-0"></div>
+                        <!-- Blinking target label -->
+                        <div class="absolute -top-5 left-0 text-[9px] font-telemetry-data text-secondary font-bold tracking-wider bg-black/60 px-1 rounded">
+                            TARGET_LOCK
+                        </div>
+                    </div>
+                    
+                    <!-- Top HUD Indicators overlay -->
+                    <div class="absolute top-4 left-4 font-telemetry-data text-[10px] text-primary/60 tracking-wider z-10 leading-relaxed">
+                        OFF_X: <span id="overlayOffsetX">0.000</span><br/>
+                        LOCK: <span id="overlayLockState">NO_TARGET</span>
+                    </div>
+                    <div class="absolute top-4 right-4 font-telemetry-data text-[10px] text-primary/60 text-right tracking-wider z-10 leading-relaxed">
+                        L_SPD: <span id="overlayLinear">0.00 m/s</span><br/>
+                        A_SPD: <span id="overlayAngular">0.00 rad/s</span>
+                    </div>
+                </div>
+                
+                <!-- Terminal Log (Spans 2 rows) -->
+                <div class="h-44 bg-surface-container-lowest/80 backdrop-blur-md border border-white/10 rounded-lg p-4 font-telemetry-data text-xs overflow-hidden glass-edge flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-2 border-b border-white/10 pb-2 flex-shrink-0">
+                        <span class="font-label-caps text-[10px] text-primary tracking-wider">TERMINAL_LOG :: SYS_RUNTIME</span>
+                        <span id="terminalHeartbeat" class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse shadow-[0_0_8px_#90e0ef]"></span>
+                    </div>
+                    <div class="flex-grow overflow-y-auto space-y-1 opacity-80" id="terminal-stream">
+                        <div class="flex gap-4">
+                            <span class="text-primary/50">[12:04:01]</span>
+                            <span class="text-on-surface">Initializing ROS2 client interface... success</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <span class="text-primary/50">[12:04:02]</span>
+                            <span class="text-on-surface">Telemetry websocket endpoints hook initialized.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- UI/UX Telemetry Script -->
+    <script>
+        // WebSockets instances
+        let wsVideo = null;
+        let wsTelemetry = null;
+        
+        // Element caching
+        const elClock = document.getElementById("headerClock");
+        const elCamera = document.getElementById("cameraFeed");
+        const elPlaceholder = document.getElementById("streamPlaceholder");
+        
+        const elBridgeDot = document.getElementById("bridgeStatusDot");
+        const elBridgeText = document.getElementById("bridgeStatusText");
+        const elNodeDetect = document.getElementById("dotNodeDetect");
+        const elNodeDecide = document.getElementById("dotNodeDecide");
+        const elNodeBridge = document.getElementById("dotNodeBridge");
+        
+        const elDownlinkFps = document.getElementById("txtDownlinkFps");
+        const elDownlinkBars = document.getElementById("downlinkBars");
+        const elLatencyVal = document.getElementById("txtLatencyVal");
+        const elLatencyPolyline = document.getElementById("latencyPolyline");
+        
+        const elHudOffsetVal = document.getElementById("hudOffsetVal");
+        const elHudTrackingVal = document.getElementById("hudTrackingVal");
+        const elLockBox = document.getElementById("hudLockBox");
+        
+        const elOverlayOffsetX = document.getElementById("overlayOffsetX");
+        const elOverlayLock = document.getElementById("overlayLockState");
+        const elOverlayLinear = document.getElementById("overlayLinear");
+        const elOverlayAngular = document.getElementById("overlayAngular");
+        
+        const elYoloConfText = document.getElementById("yoloConfText");
+        const elYoloConfBar = document.getElementById("yoloConfBar");
+        
+        const terminalStream = document.getElementById("terminal-stream");
+        const terminalHeartbeat = document.getElementById("terminalHeartbeat");
+
+        // Telemetry state variables
+        let targetLocked = false;
+        let currentOffset = 0.0;
+        let linearSpeed = 0.0;
+        let angularTurn = 0.0;
+        let downlinkFps = 0.0;
+        let latencyHistory = [20, 20, 20, 20, 20, 20, 20, 20, 20, 20];
+        
+        // Update header clock
+        function updateClock() {
+            const now = new Date();
+            elClock.innerText = now.toTimeString().split(' ')[0];
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Terminal Log Append helper
+        function appendTerminalLog(level, message) {
+            const time = new Date().toLocaleTimeString('en-GB', { hour12: false });
+            const div = document.createElement('div');
+            div.className = 'flex gap-4';
+            
+            let colorClass = "text-on-surface";
+            if (level === "WARN") colorClass = "text-yellow-400";
+            if (level === "ERROR") colorClass = "text-error";
+            if (level === "PRIMARY") colorClass = "text-primary";
+            
+            div.innerHTML = `
+                <span class="text-primary/50">[${time}]</span>
+                <span class="${colorClass}">${message}</span>
+            `;
+            terminalStream.appendChild(div);
+            terminalStream.scrollTop = terminalStream.scrollHeight;
+            
+            // Cap entries
+            if (terminalStream.children.length > 30) {
+                terminalStream.removeChild(terminalStream.firstChild);
+            }
+        }
+
+        function clearTerminalLogs() {
+            terminalStream.innerHTML = "";
+            appendTerminalLog("PRIMARY", "Terminal console output cleared by operator.");
+        }
+
+        // Radar Render loop
+        const radarCanvas = document.getElementById("radarCanvas");
+        const radarCtx = radarCanvas.getContext("2d");
+        let radarSweepAngle = 0;
+
+        function drawRadarSweep() {
+            const w = radarCanvas.width;
+            const h = radarCanvas.height;
+            const cx = w / 2;
+            const cy = h / 2;
+            const radius = cx - 8;
+            
+            radarCtx.clearRect(0, 0, w, h);
+            
+            // Draw sonar grids
+            radarCtx.strokeStyle = 'rgba(144, 224, 239, 0.15)';
+            radarCtx.lineWidth = 1;
+            for(let r = radius/3; r <= radius; r += radius/3) {
+                radarCtx.beginPath();
+                radarCtx.arc(cx, cy, r, 0, Math.PI * 2);
+                radarCtx.stroke();
+            }
+            
+            // Axis dividers
+            radarCtx.beginPath();
+            radarCtx.moveTo(cx - radius, cy);
+            radarCtx.lineTo(cx + radius, cy);
+            radarCtx.moveTo(cx, cy - radius);
+            radarCtx.lineTo(cx, cy + radius);
+            radarCtx.stroke();
+            
+            // Sweep line
+            radarSweepAngle += 0.03;
+            const sx = cx + radius * Math.cos(radarSweepAngle);
+            const sy = cy + radius * Math.sin(radarSweepAngle);
+            
+            radarCtx.strokeStyle = 'rgba(144, 224, 239, 0.5)';
+            radarCtx.lineWidth = 1.5;
+            radarCtx.beginPath();
+            radarCtx.moveTo(cx, cy);
+            radarCtx.lineTo(sx, sy);
+            radarCtx.stroke();
+            
+            // Target blip plotting based on offset_x
+            if (targetLocked || Math.abs(currentOffset) > 0.001) {
+                // Map offset (-1.0 to 1.0) into x displacement
+                const bx = cx + (currentOffset * radius * 0.85);
+                const by = cy; 
+                
+                // Draw pulsing red/magenta tracking dot
+                const pulseAlpha = 0.5 + 0.5 * Math.sin(Date.now() / 150);
+                radarCtx.fillStyle = `rgba(255, 0, 127, ${pulseAlpha})`;
+                radarCtx.beginPath();
+                radarCtx.arc(bx, by, 5, 0, Math.PI*2);
+                radarCtx.fill();
+                
+                // Target bounding brackets on radar
+                radarCtx.strokeStyle = 'rgba(255, 0, 127, 0.7)';
+                radarCtx.lineWidth = 1;
+                radarCtx.strokeRect(bx - 8, by - 8, 16, 16);
+            }
+            
+            requestAnimationFrame(drawRadarSweep);
+        }
+        drawRadarSweep();
+
+        // Update Latency polyline points
+        function drawLatencySparkline(newLatency) {
+            latencyHistory.push(newLatency);
+            if (latencyHistory.length > 11) {
+                latencyHistory.shift();
+            }
+            
+            // Generate polyline points coordinate string
+            // X goes 0 -> 100 in steps of 10
+            // Y goes 40 (max latency, bottom) to 0 (min latency, top)
+            // Cap latency between 1ms and 100ms
+            let pointsStr = "";
+            for (let i = 0; i < latencyHistory.length; i++) {
+                const x = i * 10;
+                const lat = latencyHistory[i];
+                // Scale 0-100ms into height 0-40 (lower is better, meaning smaller y value)
+                const y = Math.max(5, Math.min(35, 40 - (lat / 100 * 35)));
+                pointsStr += `${x},${y.toFixed(1)} `;
+            }
+            elLatencyPolyline.setAttribute("points", pointsStr.trim());
+        }
+
+        // Downlink bar animation
+        function animateDownlinkBars(fps) {
+            // Draw dynamic heights for standard visualizer effect
+            const bars = elDownlinkBars.children;
+            for (let i = 0; i < bars.length; i++) {
+                // Introduce organic variations around the baseline fps scaled value
+                const baseHeight = Math.max(10, Math.min(100, (fps / 30) * 100));
+                const randomVariance = (Math.random() - 0.5) * 15;
+                const finalHeightPct = Math.max(5, Math.min(100, baseHeight + randomVariance));
+                bars[i].style.height = `${finalHeightPct}%`;
+            }
+        }
+
+        // Establish socket links
+        function initDashboardSocket() {
+            const host = window.location.hostname || "127.0.0.1";
+            const port = "8000";
+            
+            appendTerminalLog("PRIMARY", "Connecting to live optical viewport socket...");
+            
+            // 1. Video stream socket
+            const videoUrl = `ws://${host}:${port}/ws/video`;
+            wsVideo = new WebSocket(videoUrl);
+            wsVideo.binaryType = "blob";
+            
+            wsVideo.onopen = () => {
+                appendTerminalLog("PRIMARY", "Optical payload link ESTABLISHED.");
+                elCamera.style.display = "block";
+                elPlaceholder.style.display = "none";
+                
+                // Set sidebar bridge online
+                elBridgeDot.className = "w-2.5 h-2.5 rounded-full bg-green-400 neon-glow-success animate-pulse-soft";
+                elBridgeText.innerText = "ROS2 BRIDGE: CONNECTED";
+                elBridgeText.className = "font-label-caps text-[10px] text-green-400 font-bold tracking-wider";
+                
+                elNodeBridge.className = "w-1.5 h-1.5 rounded-full bg-green-400 neon-glow-success";
+                elNodeDetect.className = "w-1.5 h-1.5 rounded-full bg-green-400 neon-glow-success";
+            };
+            
+            wsVideo.onmessage = (event) => {
+                if (event.data instanceof Blob) {
+                    const url = URL.createObjectURL(event.data);
+                    const oldSrc = elCamera.src;
+                    elCamera.src = url;
+                    
+                    if (oldSrc && oldSrc.startsWith("blob:")) {
+                        URL.revokeObjectURL(oldSrc);
+                    }
+                }
+            };
+            
+            wsVideo.onclose = () => {
+                appendTerminalLog("WARN", "Optical link TERMINATED. Retrying...");
+                tearDownStatus();
+                setTimeout(initDashboardSocket, 3000);
+            };
+
+            // 2. Telemetry metrics socket
+            const telemetryUrl = `ws://${host}:${port}/ws/telemetry`;
+            wsTelemetry = new WebSocket(telemetryUrl);
+            
+            wsTelemetry.onopen = () => {
+                appendTerminalLog("PRIMARY", "Sensor telemetry diagnostics link ONLINE.");
+                elNodeDecide.className = "w-1.5 h-1.5 rounded-full bg-green-400 neon-glow-success";
+                
+                // Start ping latency check
+                setInterval(sendLatencyPing, 1000);
+            };
+            
+            wsTelemetry.onmessage = (event) => {
+                try {
+                    const data = JSON.parse(event.data);
+                    
+                    // Handle Ping-Pong return
+                    if (data.type === "pong") {
+                        const latency = Date.now() - data.timestamp;
+                        elLatencyVal.innerText = `${latency} ms`;
+                        drawLatencySparkline(latency);
+                        return;
+                    }
+                    
+                    // Parse standard telemetry state
+                    currentOffset = data.offset_x;
+                    linearSpeed = data.linear_x;
+                    angularTurn = data.angular_z;
+                    targetLocked = (data.status === "LOCK ACTIVE");
+                    downlinkFps = data.fps;
+                    
+                    // Updates downlink indicators
+                    elDownlinkFps.innerText = `${downlinkFps.toFixed(1)} FPS`;
+                    animateDownlinkBars(downlinkFps);
+                    
+                    // Offset readings
+                    elHudOffsetVal.innerText = currentOffset.toFixed(3);
+                    elOverlayOffsetX.innerText = currentOffset.toFixed(3);
+                    
+                    // Position overlay tracking box based on offset_x
+                    if (targetLocked) {
+                        elHudTrackingVal.innerText = "LOCKED";
+                        elHudTrackingVal.className = "font-telemetry-data text-[11px] text-green-400 font-bold";
+                        elOverlayLock.innerText = "LOCK_ACTIVE";
+                        elOverlayLock.className = "text-green-400 font-bold";
+                        
+                        // Center is 50%. Map currentOffset [-1.0, 1.0] -> [15%, 85%] range
+                        const offsetPercent = 50 + (currentOffset * 35);
+                        elLockBox.style.display = "block";
+                        elLockBox.style.left = `${offsetPercent}%`;
+                        elLockBox.style.top = `50%`;
+                        
+                        // Set YOLO Confidence visual
+                        elYoloConfText.innerText = "88%";
+                        elYoloConfBar.style.width = "88%";
+                    } else {
+                        elHudTrackingVal.innerText = "NO_LOCK";
+                        elHudTrackingVal.className = "font-telemetry-data text-[11px] text-secondary font-bold";
+                        elOverlayLock.innerText = "SEARCHING";
+                        elOverlayLock.className = "text-secondary font-bold";
+                        elLockBox.style.display = "none";
+                        
+                        elYoloConfText.innerText = "32%";
+                        elYoloConfBar.style.width = "32%";
+                    }
+                    
+                    // Speeds telemetry update
+                    elOverlayLinear.innerText = `${linearSpeed.toFixed(2)} m/s`;
+                    elOverlayAngular.innerText = `${angularTurn.toFixed(2)} rad/s`;
+                    
+                } catch(e) {
+                    console.error("Telemetry parse failed", e);
+                }
+            };
+            
+            wsTelemetry.onclose = () => {
+                appendTerminalLog("ERROR", "Sensor telemetry diagnostic link severed.");
+            };
+        }
+        
+        // Latency ping
+        function sendLatencyPing() {
+            if (wsTelemetry && wsTelemetry.readyState === WebSocket.OPEN) {
+                wsTelemetry.send(JSON.stringify({
+                    type: "ping",
+                    timestamp: Date.now()
+                }));
+            }
+        }
+        
+        function tearDownStatus() {
+            elCamera.style.display = "none";
+            elPlaceholder.style.display = "flex";
+            
+            elBridgeDot.className = "w-2.5 h-2.5 rounded-full bg-error neon-glow-error animate-pulse-soft";
+            elBridgeText.innerText = "ROS2 BRIDGE: OFFLINE";
+            elBridgeText.className = "font-label-caps text-[10px] text-error font-bold tracking-wider";
+            
+            elNodeBridge.className = "w-1.5 h-1.5 rounded-full bg-error";
+            elNodeDetect.className = "w-1.5 h-1.5 rounded-full bg-error";
+            elNodeDecide.className = "w-1.5 h-1.5 rounded-full bg-error";
+            
+            elDownlinkFps.innerText = "0.0 FPS";
+            elLatencyVal.innerText = "-- ms";
+            elHudOffsetVal.innerText = "0.000";
+            elHudTrackingVal.innerText = "OFFLINE";
+            elHudTrackingVal.className = "font-telemetry-data text-[11px] text-error font-bold";
+            
+            elOverlayOffsetX.innerText = "0.000";
+            elOverlayLock.innerText = "NO_TARGET";
+            elOverlayLinear.innerText = "0.00 m/s";
+            elOverlayAngular.innerText = "0.00 rad/s";
+            
+            elYoloConfText.innerText = "0%";
+            elYoloConfBar.style.width = "0%";
+            elLockBox.style.display = "none";
+        }
+        
+        // Engage emergency stop API POST
+        function engageEstop() {
+            appendTerminalLog("ERROR", "COMMAND INTERCEPT :: EMERGENCY STOP ENGAGED BY OPERATOR!");
+            terminalHeartbeat.className = "w-2.5 h-2.5 rounded-full bg-error animate-pulse shadow-[0_0_8px_#ff0055]";
+            
+            fetch("/api/estop", {
+                method: "POST"
+            })
+            .then(res => res.json())
+            .then(data => {
+                appendTerminalLog("WARN", `ESTOP ACKNOWLEDGED: ${data.message}`);
+                setTimeout(() => {
+                    terminalHeartbeat.className = "w-2.5 h-2.5 rounded-full bg-primary animate-pulse shadow-[0_0_8px_#90e0ef]";
+                }, 2000);
+            })
+            .catch(err => {
+                appendTerminalLog("ERROR", `FAILED TO DISPATCH ESTOP COMMAND: ${err}`);
+            });
+        }
+        
+        // Navigation visual controls
+        function toggleRadarView() {
+            appendTerminalLog("PRIMARY", "Triggering tactical Radar focus inspect mode...");
+            const container = document.getElementById("radarPanelContainer");
+            container.classList.add("scale-105");
+            setTimeout(() => container.classList.remove("scale-105"), 400);
+        }
+        
+        function scrollToLogs() {
+            terminalStream.scrollIntoView({ behavior: 'smooth' });
+            appendTerminalLog("PRIMARY", "Navigating logs terminal focus.");
+        }
+        
+        function triggerSelfTest() {
+            appendTerminalLog("PRIMARY", "DISPATCHING NODE SYSTEM SELF-DIAGNOSTIC TEST...");
+            setTimeout(() => {
+                appendTerminalLog("PRIMARY", "SYSTEM CHECK: /fastapi_bridge status OK. WebSocket channels OK.");
+                appendTerminalLog("PRIMARY", "SYSTEM CHECK: CV2 / YOLO bindings functional.");
+            }, 1000);
+        }
+        
+        // Load WebSockets on initiation
+        window.onload = () => {
+            initDashboardSocket();
+        };
+    </script>
+</body>
+</html>

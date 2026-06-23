@@ -1,0 +1,22 @@
+running develop
+running egg_info
+writing visionnav_bot.egg-info/PKG-INFO
+writing dependency_links to visionnav_bot.egg-info/dependency_links.txt
+writing entry points to visionnav_bot.egg-info/entry_points.txt
+writing requirements to visionnav_bot.egg-info/requires.txt
+writing top-level names to visionnav_bot.egg-info/top_level.txt
+reading manifest file 'visionnav_bot.egg-info/SOURCES.txt'
+writing manifest file 'visionnav_bot.egg-info/SOURCES.txt'
+running build_ext
+Creating /workspace/install/visionnav_bot/lib/python3.12/site-packages/visionnav-bot.egg-link (link to .)
+Installing decision_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+Installing detection_node script to /workspace/install/visionnav_bot/lib/visionnav_bot
+Installing fastapi_bridge script to /workspace/install/visionnav_bot/lib/visionnav_bot
+
+Installed /workspace/build/visionnav_bot
+running symlink_data
+symbolically linking /workspace/build/visionnav_bot/resource/visionnav_bot -> /workspace/install/visionnav_bot/share/ament_index/resource_index/packages
+symbolically linking /workspace/build/visionnav_bot/package.xml -> /workspace/install/visionnav_bot/share/visionnav_bot
+symbolically linking /workspace/build/visionnav_bot/launch/spawn_robot.launch.py -> /workspace/install/visionnav_bot/share/visionnav_bot/launch
+symbolically linking /workspace/build/visionnav_bot/urdf/visionnav_bot.urdf -> /workspace/install/visionnav_bot/share/visionnav_bot/urdf
+creating /workspace/install/visionnav_bot/share/visionnav_bot/worlds

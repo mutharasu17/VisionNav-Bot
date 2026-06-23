@@ -1,0 +1,1 @@
+/workspace/build/visionnav_interfaces/rosidl_generator_rs/visionnav_interfaces/rust/build.rs

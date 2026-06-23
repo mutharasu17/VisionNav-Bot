@@ -1,0 +1,241 @@
+[0.033s] Invoking command in '/workspace/build/visionnav_interfaces': CFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CXXFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include /usr/bin/cmake /workspace/src/visionnav_interfaces -DCMAKE_INSTALL_PREFIX=/workspace/install/visionnav_interfaces
+[0.337s] -- The C compiler identification is GNU 13.3.0
+[0.582s] -- The CXX compiler identification is GNU 13.3.0
+[0.655s] -- Detecting C compiler ABI info
+[1.141s] -- Detecting C compiler ABI info - done
+[1.154s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.154s] -- Detecting C compile features
+[1.155s] -- Detecting C compile features - done
+[1.197s] -- Detecting CXX compiler ABI info
+[1.662s] -- Detecting CXX compiler ABI info - done
+[1.673s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.674s] -- Detecting CXX compile features
+[1.674s] -- Detecting CXX compile features - done
+[1.682s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.121s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.285s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.317s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.327s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.340s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.354s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.377s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.391s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.950s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.098s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.942s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.947s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[7.354s] -- Found PythonExtra: /usr/bin/python3  
+[8.348s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[8.527s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[8.557s] -- Configuring done (8.5s)
+[8.678s] -- Generating done (0.1s)
+[8.754s] -- Build files have been written to: /workspace/build/visionnav_interfaces
+[8.765s] Invoked command in '/workspace/build/visionnav_interfaces' returned '0': CFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CXXFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include /usr/bin/cmake /workspace/src/visionnav_interfaces -DCMAKE_INSTALL_PREFIX=/workspace/install/visionnav_interfaces
+[8.770s] Invoking command in '/workspace/build/visionnav_interfaces': CFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CXXFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include /usr/bin/cmake --build /workspace/build/visionnav_interfaces -- -j5 -l5
+[9.197s] [  5%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[9.202s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[9.295s] [  5%] Built target ament_cmake_python_copy_visionnav_interfaces
+[9.627s] [  5%] Built target visionnav_interfaces__rosidl_generator_type_description
+[9.747s] [  5%] Built target visionnav_interfaces__rs
+[9.786s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[9.794s] running egg_info
+[9.795s] creating visionnav_interfaces.egg-info
+[9.804s] writing visionnav_interfaces.egg-info/PKG-INFO
+[9.806s] writing dependency_links to visionnav_interfaces.egg-info/dependency_links.txt
+[9.807s] writing top-level names to visionnav_interfaces.egg-info/top_level.txt
+[9.807s] writing manifest file 'visionnav_interfaces.egg-info/SOURCES.txt'
+[9.841s] reading manifest file 'visionnav_interfaces.egg-info/SOURCES.txt'
+[9.845s] writing manifest file 'visionnav_interfaces.egg-info/SOURCES.txt'
+[9.891s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.915s] [ 11%] Built target ament_cmake_python_build_visionnav_interfaces_egg
+[10.255s] [ 17%] [32mBuilding C object CMakeFiles/visionnav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/visionnav_interfaces/msg/detail/target_offset__type_support.c.o[0m
+[10.255s] [ 17%] [32mBuilding C object CMakeFiles/visionnav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/visionnav_interfaces/msg/detail/target_offset__description.c.o[0m
+[10.265s] [ 20%] [32mBuilding C object CMakeFiles/visionnav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/visionnav_interfaces/msg/detail/target_offset__functions.c.o[0m
+[10.287s] [ 20%] Built target visionnav_interfaces__cpp
+[10.534s] [ 22%] [32m[1mLinking C shared library libvisionnav_interfaces__rosidl_generator_c.so[0m
+[10.693s] [ 22%] Built target visionnav_interfaces__rosidl_generator_c
+[10.770s] [ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[10.773s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[10.794s] [ 31%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[10.799s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[10.801s] [ 37%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[11.177s] [ 40%] [32mBuilding CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visionnav_interfaces/msg/target_offset__type_support.cpp.o[0m
+[11.200s] [ 42%] [32mBuilding CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/visionnav_interfaces/msg/target_offset__type_support.cpp.o[0m
+[11.241s] [ 45%] [32mBuilding C object CMakeFiles/visionnav_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visionnav_interfaces/msg/detail/target_offset__type_support.c.o[0m
+[11.274s] [ 51%] [32mBuilding CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visionnav_interfaces/msg/detail/target_offset__type_support_c.cpp.o[0m
+[11.277s] [ 51%] [32mBuilding CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visionnav_interfaces/msg/detail/target_offset__type_support.cpp.o[0m
+[11.495s] [ 54%] [32m[1mLinking CXX shared library libvisionnav_interfaces__rosidl_typesupport_c.so[0m
+[11.526s] [ 57%] [32m[1mLinking C shared library libvisionnav_interfaces__rosidl_typesupport_introspection_c.so[0m
+[11.697s] [ 57%] Built target visionnav_interfaces__rosidl_typesupport_c
+[11.748s] [ 57%] Built target visionnav_interfaces__rosidl_typesupport_introspection_c
+[11.786s] [ 60%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[11.803s] [ 62%] [32m[1mLinking CXX shared library libvisionnav_interfaces__rosidl_typesupport_cpp.so[0m
+[11.906s] [ 65%] [32m[1mLinking CXX shared library libvisionnav_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[12.009s] [ 65%] Built target visionnav_interfaces__rosidl_typesupport_cpp
+[12.028s] [ 68%] [32m[1mLinking CXX shared library libvisionnav_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[12.109s] [ 68%] Built target visionnav_interfaces__rosidl_typesupport_introspection_cpp
+[12.195s] [ 71%] [32mBuilding CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visionnav_interfaces/msg/detail/dds_fastrtps/target_offset__type_support.cpp.o[0m
+[12.212s] [ 71%] Built target visionnav_interfaces__rosidl_typesupport_fastrtps_c
+[12.766s] [ 74%] [32m[1mLinking CXX shared library libvisionnav_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[12.924s] [ 74%] Built target visionnav_interfaces__rosidl_typesupport_fastrtps_cpp
+[13.067s] [ 74%] Built target visionnav_interfaces
+[13.210s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[13.536s] [ 77%] Built target visionnav_interfaces__py
+[13.681s] [ 80%] [32mBuilding C object CMakeFiles/visionnav_interfaces__rosidl_generator_py.dir/rosidl_generator_py/visionnav_interfaces/msg/_target_offset_s.c.o[0m
+[14.018s] [ 82%] [32m[1mLinking C shared library libvisionnav_interfaces__rosidl_generator_py.so[0m
+[14.365s] [ 82%] Built target visionnav_interfaces__rosidl_generator_py
+[14.555s] [ 88%] [32mBuilding C object CMakeFiles/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[14.556s] [ 91%] [32mBuilding C object CMakeFiles/visionnav_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[14.558s] [ 91%] [32mBuilding C object CMakeFiles/visionnav_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[14.875s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so[0m
+[14.876s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[14.890s] [100%] [32m[1mLinking C shared module rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[15.048s] [100%] Built target visionnav_interfaces_s__rosidl_typesupport_introspection_c
+[15.057s] [100%] Built target visionnav_interfaces_s__rosidl_typesupport_c
+[15.060s] [100%] Built target visionnav_interfaces_s__rosidl_typesupport_fastrtps_c
+[15.101s] Invoked command in '/workspace/build/visionnav_interfaces' returned '0': CFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CXXFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include /usr/bin/cmake --build /workspace/build/visionnav_interfaces -- -j5 -l5
+[15.142s] Invoking command in '/workspace/build/visionnav_interfaces': CFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CXXFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include /usr/bin/cmake --install /workspace/build/visionnav_interfaces
+[15.184s] -- Install configuration: ""
+[15.186s] -- Installing: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/rosidl_interfaces/visionnav_interfaces
+[15.189s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/msg/TargetOffset.json
+[15.190s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces
+[15.191s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg
+[15.192s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_generator_c__visibility_control.h
+[15.193s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail
+[15.194s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__functions.h
+[15.195s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.c
+[15.196s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__struct.h
+[15.197s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__functions.c
+[15.198s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.h
+[15.200s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__description.c
+[15.201s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/target_offset.h
+[15.202s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/library_path.sh
+[15.203s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/library_path.dsv
+[15.205s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_c.so
+[15.208s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_c.so" to ""
+[15.208s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces
+[15.209s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg
+[15.209s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail
+[15.210s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_fastrtps_c.h
+[15.211s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[15.212s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_c.so
+[15.213s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[15.214s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces
+[15.214s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg
+[15.214s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail
+[15.215s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.hpp
+[15.215s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__traits.hpp
+[15.217s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__struct.hpp
+[15.218s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__builder.hpp
+[15.219s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[15.220s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/target_offset.hpp
+[15.221s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces
+[15.221s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg
+[15.222s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[15.223s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail
+[15.223s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_fastrtps_cpp.hpp
+[15.224s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/dds_fastrtps
+[15.225s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[15.227s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[15.227s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces
+[15.227s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg
+[15.227s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail
+[15.228s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.c
+[15.229s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_introspection_c.h
+[15.230s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.231s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_c.so
+[15.233s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[15.233s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_c.so
+[15.234s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_c.so" to ""
+[15.235s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces
+[15.235s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg
+[15.235s] -- Up-to-date: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail
+[15.236s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_introspection_cpp.hpp
+[15.236s] -- Installing: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.cpp
+[15.238s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_cpp.so
+[15.239s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[15.240s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_cpp.so
+[15.241s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_cpp.so" to ""
+[15.241s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/pythonpath.sh
+[15.242s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/pythonpath.dsv
+[15.243s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info
+[15.244s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[15.245s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[15.247s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[15.248s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[15.249s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces
+[15.250s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_c.c
+[15.251s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.252s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg
+[15.252s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/_target_offset.py
+[15.254s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/__init__.py
+[15.254s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/_target_offset_s.c
+[15.256s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[15.257s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so
+[15.258s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/__init__.py
+[15.259s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[15.260s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so
+[15.353s] Listing '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces'...
+[15.354s] Compiling '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/__init__.py'...
+[15.354s] Listing '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg'...
+[15.354s] Compiling '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/__init__.py'...
+[15.354s] Compiling '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/_target_offset.py'...
+[15.360s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[15.362s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[15.362s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so
+[15.364s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[15.365s] -- Installing: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so
+[15.366s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so" to ""
+[15.366s] -- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_py.so
+[15.368s] -- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_py.so" to ""
+[15.368s] -- Installing: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/rust_packages/visionnav_interfaces
+[15.369s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust
+[15.370s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/Cargo.toml
+[15.371s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/build.rs
+[15.372s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src
+[15.373s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/msg
+[15.373s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/msg/rmw.rs
+[15.374s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/lib.rs
+[15.376s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/msg.rs
+[15.377s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/msg/TargetOffset.idl
+[15.378s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/msg/TargetOffset.msg
+[15.379s] -- Installing: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/package_run_dependencies/visionnav_interfaces
+[15.380s] -- Installing: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/parent_prefix_path/visionnav_interfaces
+[15.381s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/ament_prefix_path.sh
+[15.382s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/ament_prefix_path.dsv
+[15.383s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/path.sh
+[15.384s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/path.dsv
+[15.385s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.bash
+[15.386s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.sh
+[15.388s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.zsh
+[15.389s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.dsv
+[15.390s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/package.dsv
+[15.391s] -- Installing: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/packages/visionnav_interfaces
+[15.392s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_cExport.cmake
+[15.394s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_cExport-noconfig.cmake
+[15.395s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[15.396s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[15.397s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_cppExport.cmake
+[15.399s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[15.400s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[15.402s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[15.403s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[15.404s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cExport.cmake
+[15.405s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[15.406s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[15.408s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[15.408s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cppExport.cmake
+[15.410s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[15.411s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_pyExport.cmake
+[15.412s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[15.413s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/rosidl_cmake-extras.cmake
+[15.414s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.416s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.417s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[15.418s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[15.419s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[15.420s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[15.421s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfacesConfig.cmake
+[15.422s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfacesConfig-version.cmake
+[15.423s] -- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/package.xml
+[15.430s] Invoked command in '/workspace/build/visionnav_interfaces' returned '0': CFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CXXFLAGS=-I/usr/lib/python3/dist-packages/numpy/core/include /usr/bin/cmake --install /workspace/build/visionnav_interfaces

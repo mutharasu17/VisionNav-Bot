@@ -1,0 +1,386 @@
+[0.000000] (-) TimerEvent: {}
+[0.000184] (-) JobUnselected: {'identifier': 'visionnav_bot'}
+[0.001044] (visionnav_interfaces) JobQueued: {'identifier': 'visionnav_interfaces', 'dependencies': OrderedDict()}
+[0.001168] (visionnav_interfaces) JobStarted: {'identifier': 'visionnav_interfaces'}
+[0.028286] (visionnav_interfaces) JobProgress: {'identifier': 'visionnav_interfaces', 'progress': 'cmake'}
+[0.030282] (visionnav_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/workspace/src/visionnav_interfaces', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/workspace/install/visionnav_interfaces'], 'cwd': '/workspace/build/visionnav_interfaces', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'be3abfc97bfb', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/visionnav_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.098658] (-) TimerEvent: {}
+[0.199636] (-) TimerEvent: {}
+[0.300653] (-) TimerEvent: {}
+[0.366377] (visionnav_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.402133] (-) TimerEvent: {}
+[0.502635] (-) TimerEvent: {}
+[0.603624] (-) TimerEvent: {}
+[0.614452] (visionnav_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.685130] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.705592] (-) TimerEvent: {}
+[0.807624] (-) TimerEvent: {}
+[0.908624] (-) TimerEvent: {}
+[1.009612] (-) TimerEvent: {}
+[1.112631] (-) TimerEvent: {}
+[1.175598] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.187638] (visionnav_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.188550] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.188830] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.213596] (-) TimerEvent: {}
+[1.231537] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.314627] (-) TimerEvent: {}
+[1.416669] (-) TimerEvent: {}
+[1.518638] (-) TimerEvent: {}
+[1.619633] (-) TimerEvent: {}
+[1.703964] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.715336] (visionnav_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.715626] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.715994] (visionnav_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.720593] (-) TimerEvent: {}
+[1.724490] (visionnav_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.821627] (-) TimerEvent: {}
+[1.923661] (-) TimerEvent: {}
+[2.028622] (-) TimerEvent: {}
+[2.130631] (-) TimerEvent: {}
+[2.173860] (visionnav_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.231631] (-) TimerEvent: {}
+[2.295341] (visionnav_interfaces) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.332607] (-) TimerEvent: {}
+[2.340277] (visionnav_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[2.373305] (visionnav_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.383893] (visionnav_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.398065] (visionnav_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.411014] (visionnav_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.433610] (-) TimerEvent: {}
+[2.433769] (visionnav_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[2.448628] (visionnav_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[2.534621] (-) TimerEvent: {}
+[2.636622] (-) TimerEvent: {}
+[2.737620] (-) TimerEvent: {}
+[2.839621] (-) TimerEvent: {}
+[2.941628] (-) TimerEvent: {}
+[3.042626] (-) TimerEvent: {}
+[3.143622] (-) TimerEvent: {}
+[3.244631] (-) TimerEvent: {}
+[3.345632] (-) TimerEvent: {}
+[3.448628] (-) TimerEvent: {}
+[3.550624] (-) TimerEvent: {}
+[3.652632] (-) TimerEvent: {}
+[3.754618] (-) TimerEvent: {}
+[3.855619] (-) TimerEvent: {}
+[3.956628] (-) TimerEvent: {}
+[3.984298] (visionnav_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[4.058117] (-) TimerEvent: {}
+[4.158610] (-) TimerEvent: {}
+[4.264126] (-) TimerEvent: {}
+[4.367620] (-) TimerEvent: {}
+[4.470629] (-) TimerEvent: {}
+[4.571609] (-) TimerEvent: {}
+[4.672610] (-) TimerEvent: {}
+[4.775622] (-) TimerEvent: {}
+[4.876637] (-) TimerEvent: {}
+[4.977624] (-) TimerEvent: {}
+[5.080625] (-) TimerEvent: {}
+[5.182615] (-) TimerEvent: {}
+[5.284619] (-) TimerEvent: {}
+[5.386635] (-) TimerEvent: {}
+[5.488626] (-) TimerEvent: {}
+[5.590621] (-) TimerEvent: {}
+[5.692617] (-) TimerEvent: {}
+[5.793626] (-) TimerEvent: {}
+[5.895621] (-) TimerEvent: {}
+[5.997814] (-) TimerEvent: {}
+[6.098621] (-) TimerEvent: {}
+[6.135724] (visionnav_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.199863] (-) TimerEvent: {}
+[6.300621] (-) TimerEvent: {}
+[6.404625] (-) TimerEvent: {}
+[6.506620] (-) TimerEvent: {}
+[6.608628] (-) TimerEvent: {}
+[6.709628] (-) TimerEvent: {}
+[6.810634] (-) TimerEvent: {}
+[6.911626] (-) TimerEvent: {}
+[6.995626] (visionnav_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.998820] (visionnav_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[7.012588] (-) TimerEvent: {}
+[7.115611] (-) TimerEvent: {}
+[7.217619] (-) TimerEvent: {}
+[7.319623] (-) TimerEvent: {}
+[7.408036] (visionnav_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[7.420588] (-) TimerEvent: {}
+[7.526856] (-) TimerEvent: {}
+[7.629377] (-) TimerEvent: {}
+[7.731611] (-) TimerEvent: {}
+[7.833627] (-) TimerEvent: {}
+[7.934621] (-) TimerEvent: {}
+[8.038627] (-) TimerEvent: {}
+[8.140615] (-) TimerEvent: {}
+[8.242634] (-) TimerEvent: {}
+[8.343624] (-) TimerEvent: {}
+[8.407947] (visionnav_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[8.444614] (-) TimerEvent: {}
+[8.547627] (-) TimerEvent: {}
+[8.589219] (visionnav_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[8.621936] (visionnav_interfaces) StdoutLine: {'line': b'-- Configuring done (8.6s)\n'}
+[8.648673] (-) TimerEvent: {}
+[8.742520] (visionnav_interfaces) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[8.749597] (-) TimerEvent: {}
+[8.775622] (visionnav_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /workspace/build/visionnav_interfaces\n'}
+[8.784015] (visionnav_interfaces) CommandEnded: {'returncode': 0}
+[8.784583] (visionnav_interfaces) JobProgress: {'identifier': 'visionnav_interfaces', 'progress': 'build'}
+[8.784981] (visionnav_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/build/visionnav_interfaces', '--', '-j5', '-l5'], 'cwd': '/workspace/build/visionnav_interfaces', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'be3abfc97bfb', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/visionnav_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[8.850612] (-) TimerEvent: {}
+[8.952621] (-) TimerEvent: {}
+[9.054622] (-) TimerEvent: {}
+[9.117845] (visionnav_interfaces) StdoutLine: {'line': b'[  2%] Generating Rust code for ROS interfaces\n'}
+[9.122194] (visionnav_interfaces) StdoutLine: {'line': b'[  5%] Generating type hashes for ROS interfaces\n'}
+[9.158653] (-) TimerEvent: {}
+[9.159602] (visionnav_interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_symlink_visionnav_interfaces\n'}
+[9.259622] (-) TimerEvent: {}
+[9.361106] (-) TimerEvent: {}
+[9.394612] (visionnav_interfaces) StdoutLine: {'line': b'[  5%] Built target visionnav_interfaces__rosidl_generator_type_description\n'}
+[9.461627] (-) TimerEvent: {}
+[9.485358] (visionnav_interfaces) StdoutLine: {'line': b'[  8%] Generating C code for ROS interfaces\n'}
+[9.488658] (visionnav_interfaces) StdoutLine: {'line': b'[  8%] Built target visionnav_interfaces__rs\n'}
+[9.492420] (visionnav_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[9.492901] (visionnav_interfaces) StdoutLine: {'line': b'creating visionnav_interfaces.egg-info\n'}
+[9.501716] (visionnav_interfaces) StdoutLine: {'line': b'writing visionnav_interfaces.egg-info/PKG-INFO\n'}
+[9.502559] (visionnav_interfaces) StdoutLine: {'line': b'writing dependency_links to visionnav_interfaces.egg-info/dependency_links.txt\n'}
+[9.503305] (visionnav_interfaces) StdoutLine: {'line': b'writing top-level names to visionnav_interfaces.egg-info/top_level.txt\n'}
+[9.504096] (visionnav_interfaces) StdoutLine: {'line': b"writing manifest file 'visionnav_interfaces.egg-info/SOURCES.txt'\n"}
+[9.530486] (visionnav_interfaces) StdoutLine: {'line': b"reading manifest file 'visionnav_interfaces.egg-info/SOURCES.txt'\n"}
+[9.534051] (visionnav_interfaces) StdoutLine: {'line': b"writing manifest file 'visionnav_interfaces.egg-info/SOURCES.txt'\n"}
+[9.562620] (-) TimerEvent: {}
+[9.579025] (visionnav_interfaces) StdoutLine: {'line': b'[ 11%] Generating C++ code for ROS interfaces\n'}
+[9.599568] (visionnav_interfaces) StdoutLine: {'line': b'[ 11%] Built target ament_cmake_python_build_visionnav_interfaces_egg\n'}
+[9.663621] (-) TimerEvent: {}
+[9.764627] (-) TimerEvent: {}
+[9.865626] (-) TimerEvent: {}
+[9.935596] (visionnav_interfaces) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/visionnav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/visionnav_interfaces/msg/detail/target_offset__functions.c.o\n'}
+[9.936001] (visionnav_interfaces) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/visionnav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/visionnav_interfaces/msg/detail/target_offset__description.c.o\n'}
+[9.939469] (visionnav_interfaces) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/visionnav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/visionnav_interfaces/msg/detail/target_offset__type_support.c.o\n'}
+[9.945580] (visionnav_interfaces) StdoutLine: {'line': b'[ 20%] Built target visionnav_interfaces__cpp\n'}
+[9.966592] (-) TimerEvent: {}
+[10.067624] (-) TimerEvent: {}
+[10.168627] (-) TimerEvent: {}
+[10.207509] (visionnav_interfaces) StdoutLine: {'line': b'[ 22%] Linking C shared library libvisionnav_interfaces__rosidl_generator_c.so\n'}
+[10.269636] (-) TimerEvent: {}
+[10.364340] (visionnav_interfaces) StdoutLine: {'line': b'[ 22%] Built target visionnav_interfaces__rosidl_generator_c\n'}
+[10.370588] (-) TimerEvent: {}
+[10.442343] (visionnav_interfaces) StdoutLine: {'line': b'[ 25%] Generating C introspection for ROS interfaces\n'}
+[10.447878] (visionnav_interfaces) StdoutLine: {'line': b'[ 28%] Generating C++ type support dispatch for ROS interfaces\n'}
+[10.457543] (visionnav_interfaces) StdoutLine: {'line': b'[ 34%] Generating C type support for eProsima Fast-RTPS\n'}
+[10.459217] (visionnav_interfaces) StdoutLine: {'line': b'[ 34%] Generating C type support dispatch for ROS interfaces\n'}
+[10.465748] (visionnav_interfaces) StdoutLine: {'line': b'[ 37%] Generating C++ introspection for ROS interfaces\n'}
+[10.471705] (-) TimerEvent: {}
+[10.574635] (-) TimerEvent: {}
+[10.675629] (-) TimerEvent: {}
+[10.776628] (-) TimerEvent: {}
+[10.850163] (visionnav_interfaces) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visionnav_interfaces/msg/target_offset__type_support.cpp.o\n'}
+[10.877726] (-) TimerEvent: {}
+[10.880698] (visionnav_interfaces) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/visionnav_interfaces/msg/target_offset__type_support.cpp.o\n'}
+[10.903599] (visionnav_interfaces) StdoutLine: {'line': b'[ 45%] Building C object CMakeFiles/visionnav_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visionnav_interfaces/msg/detail/target_offset__type_support.c.o\n'}
+[10.933969] (visionnav_interfaces) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visionnav_interfaces/msg/detail/target_offset__type_support.cpp.o\n'}
+[10.936529] (visionnav_interfaces) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visionnav_interfaces/msg/detail/target_offset__type_support_c.cpp.o\n'}
+[10.978628] (-) TimerEvent: {}
+[11.079647] (-) TimerEvent: {}
+[11.178057] (visionnav_interfaces) StdoutLine: {'line': b'[ 54%] Linking CXX shared library libvisionnav_interfaces__rosidl_typesupport_c.so\n'}
+[11.180669] (-) TimerEvent: {}
+[11.198499] (visionnav_interfaces) StdoutLine: {'line': b'[ 57%] Linking C shared library libvisionnav_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[11.283646] (-) TimerEvent: {}
+[11.386633] (-) TimerEvent: {}
+[11.416625] (visionnav_interfaces) StdoutLine: {'line': b'[ 57%] Built target visionnav_interfaces__rosidl_typesupport_c\n'}
+[11.455824] (visionnav_interfaces) StdoutLine: {'line': b'[ 57%] Built target visionnav_interfaces__rosidl_typesupport_introspection_c\n'}
+[11.459454] (visionnav_interfaces) StdoutLine: {'line': b'[ 60%] Linking CXX shared library libvisionnav_interfaces__rosidl_typesupport_cpp.so\n'}
+[11.487624] (-) TimerEvent: {}
+[11.509264] (visionnav_interfaces) StdoutLine: {'line': b'[ 62%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[11.551665] (visionnav_interfaces) StdoutLine: {'line': b'[ 65%] Linking CXX shared library libvisionnav_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[11.588632] (-) TimerEvent: {}
+[11.664113] (visionnav_interfaces) StdoutLine: {'line': b'[ 65%] Built target visionnav_interfaces__rosidl_typesupport_cpp\n'}
+[11.676152] (visionnav_interfaces) StdoutLine: {'line': b'[ 68%] Linking CXX shared library libvisionnav_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[11.689616] (-) TimerEvent: {}
+[11.762862] (visionnav_interfaces) StdoutLine: {'line': b'[ 68%] Built target visionnav_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[11.790627] (-) TimerEvent: {}
+[11.857239] (visionnav_interfaces) StdoutLine: {'line': b'[ 68%] Built target visionnav_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[11.891604] (-) TimerEvent: {}
+[11.914025] (visionnav_interfaces) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/visionnav_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visionnav_interfaces/msg/detail/dds_fastrtps/target_offset__type_support.cpp.o\n'}
+[11.992614] (-) TimerEvent: {}
+[12.094625] (-) TimerEvent: {}
+[12.196381] (-) TimerEvent: {}
+[12.296882] (-) TimerEvent: {}
+[12.398131] (-) TimerEvent: {}
+[12.477956] (visionnav_interfaces) StdoutLine: {'line': b'[ 74%] Linking CXX shared library libvisionnav_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.498596] (-) TimerEvent: {}
+[12.601626] (-) TimerEvent: {}
+[12.641119] (visionnav_interfaces) StdoutLine: {'line': b'[ 74%] Built target visionnav_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[12.706616] (-) TimerEvent: {}
+[12.782822] (visionnav_interfaces) StdoutLine: {'line': b'[ 74%] Built target visionnav_interfaces\n'}
+[12.807826] (-) TimerEvent: {}
+[12.910360] (-) TimerEvent: {}
+[12.925931] (visionnav_interfaces) StdoutLine: {'line': b'[ 77%] Generating Python code for ROS interfaces\n'}
+[13.010620] (-) TimerEvent: {}
+[13.112612] (-) TimerEvent: {}
+[13.213628] (-) TimerEvent: {}
+[13.243996] (visionnav_interfaces) StdoutLine: {'line': b'[ 77%] Built target visionnav_interfaces__py\n'}
+[13.314632] (-) TimerEvent: {}
+[13.389833] (visionnav_interfaces) StdoutLine: {'line': b'[ 80%] Building C object CMakeFiles/visionnav_interfaces__rosidl_generator_py.dir/rosidl_generator_py/visionnav_interfaces/msg/_target_offset_s.c.o\n'}
+[13.415592] (-) TimerEvent: {}
+[13.520615] (-) TimerEvent: {}
+[13.621620] (-) TimerEvent: {}
+[13.717822] (visionnav_interfaces) StdoutLine: {'line': b'[ 82%] Linking C shared library libvisionnav_interfaces__rosidl_generator_py.so\n'}
+[13.722587] (-) TimerEvent: {}
+[13.827651] (-) TimerEvent: {}
+[13.876621] (visionnav_interfaces) StdoutLine: {'line': b'[ 82%] Built target visionnav_interfaces__rosidl_generator_py\n'}
+[13.932622] (-) TimerEvent: {}
+[14.034626] (-) TimerEvent: {}
+[14.049184] (visionnav_interfaces) StdoutLine: {'line': b'[ 88%] Building C object CMakeFiles/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[14.049730] (visionnav_interfaces) StdoutLine: {'line': b'[ 88%] Building C object CMakeFiles/visionnav_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[14.065119] (visionnav_interfaces) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/visionnav_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_c.c.o\n'}
+[14.135615] (-) TimerEvent: {}
+[14.236656] (-) TimerEvent: {}
+[14.340661] (-) TimerEvent: {}
+[14.378623] (visionnav_interfaces) StdoutLine: {'line': b'[ 94%] Linking C shared module rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[14.387976] (visionnav_interfaces) StdoutLine: {'line': b'[ 97%] Linking C shared module rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[14.392068] (visionnav_interfaces) StdoutLine: {'line': b'[100%] Linking C shared module rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so\n'}
+[14.441890] (-) TimerEvent: {}
+[14.542629] (-) TimerEvent: {}
+[14.552312] (visionnav_interfaces) StdoutLine: {'line': b'[100%] Built target visionnav_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[14.555872] (visionnav_interfaces) StdoutLine: {'line': b'[100%] Built target visionnav_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[14.575258] (visionnav_interfaces) StdoutLine: {'line': b'[100%] Built target visionnav_interfaces_s__rosidl_typesupport_c\n'}
+[14.616923] (visionnav_interfaces) CommandEnded: {'returncode': 0}
+[14.619359] (visionnav_interfaces) JobProgress: {'identifier': 'visionnav_interfaces', 'progress': 'install'}
+[14.643604] (-) TimerEvent: {}
+[14.657691] (visionnav_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/build/visionnav_interfaces'], 'cwd': '/workspace/build/visionnav_interfaces', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'be3abfc97bfb', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/visionnav_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[14.699892] (visionnav_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[14.702520] (visionnav_interfaces) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[14.706482] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/rosidl_interfaces/visionnav_interfaces\n'}
+[14.741057] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/msg/TargetOffset.json\n'}
+[14.744588] (-) TimerEvent: {}
+[14.778513] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__functions.h\n'}
+[14.810238] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__struct.h\n'}
+[14.841596] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.h\n'}
+[14.845589] (-) TimerEvent: {}
+[14.873086] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[14.905157] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/target_offset.h\n'}
+[14.937112] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/library_path.sh\n'}
+[14.946620] (-) TimerEvent: {}
+[14.968634] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/library_path.dsv\n'}
+[15.001636] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_fastrtps_c.h\n'}
+[15.033066] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[15.047589] (-) TimerEvent: {}
+[15.064989] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__builder.hpp\n'}
+[15.096596] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__struct.hpp\n'}
+[15.127811] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__traits.hpp\n'}
+[15.148589] (-) TimerEvent: {}
+[15.158903] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__type_support.hpp\n'}
+[15.190237] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[15.221485] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/target_offset.hpp\n'}
+[15.249620] (-) TimerEvent: {}
+[15.255190] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.287259] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[15.319970] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_introspection_c.h\n'}
+[15.350606] (-) TimerEvent: {}
+[15.351992] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[15.384593] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/include/visionnav_interfaces/visionnav_interfaces/msg/detail/target_offset__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.416589] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/pythonpath.sh\n'}
+[15.448461] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/pythonpath.dsv\n'}
+[15.452579] (-) TimerEvent: {}
+[15.481412] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[15.513368] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[15.546986] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[15.553588] (-) TimerEvent: {}
+[15.578867] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[15.612373] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/__init__.py\n'}
+[15.643884] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[15.654789] (-) TimerEvent: {}
+[15.675175] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[15.706382] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/_visionnav_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[15.738267] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/__init__.py\n'}
+[15.755584] (-) TimerEvent: {}
+[15.770179] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/_target_offset.py\n'}
+[15.801348] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/_target_offset_s.c\n'}
+[15.833056] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so\n'}
+[15.856607] (-) TimerEvent: {}
+[15.865000] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.896923] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[15.929462] (visionnav_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.930023] (visionnav_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[15.930467] (visionnav_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so\n'}
+[15.930982] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/rust_packages/visionnav_interfaces\n'}
+[15.957599] (-) TimerEvent: {}
+[15.964159] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/Cargo.toml\n'}
+[15.995982] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/build.rs\n'}
+[16.027806] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/lib.rs\n'}
+[16.058600] (-) TimerEvent: {}
+[16.059561] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/msg.rs\n'}
+[16.091557] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/rust/src/msg/rmw.rs\n'}
+[16.122801] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/msg/TargetOffset.idl\n'}
+[16.154130] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/msg/TargetOffset.msg\n'}
+[16.159587] (-) TimerEvent: {}
+[16.185909] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/package_run_dependencies/visionnav_interfaces\n'}
+[16.217760] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/parent_prefix_path/visionnav_interfaces\n'}
+[16.249020] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/ament_prefix_path.sh\n'}
+[16.260588] (-) TimerEvent: {}
+[16.280393] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/ament_prefix_path.dsv\n'}
+[16.312147] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/path.sh\n'}
+[16.343886] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/environment/path.dsv\n'}
+[16.361593] (-) TimerEvent: {}
+[16.375581] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.bash\n'}
+[16.407815] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.sh\n'}
+[16.439677] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.zsh\n'}
+[16.462602] (-) TimerEvent: {}
+[16.471380] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/local_setup.dsv\n'}
+[16.502998] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/package.dsv\n'}
+[16.534879] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/ament_index/resource_index/packages/visionnav_interfaces\n'}
+[16.563600] (-) TimerEvent: {}
+[16.566587] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[16.598002] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[16.629310] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[16.660695] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[16.664585] (-) TimerEvent: {}
+[16.691976] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[16.723352] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[16.754515] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[16.765586] (-) TimerEvent: {}
+[16.786045] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfacesConfig.cmake\n'}
+[16.817141] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfacesConfig-version.cmake\n'}
+[16.848592] (visionnav_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/package.xml\n'}
+[16.866594] (-) TimerEvent: {}
+[16.881083] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_c.so\n'}
+[16.884813] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_c.so" to ""\n'}
+[16.885055] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[16.886323] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[16.886796] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[16.888128] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[16.888515] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[16.889874] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[16.890086] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_c.so\n'}
+[16.891393] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[16.891737] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[16.892938] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[16.893388] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_cpp.so\n'}
+[16.894584] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[16.967638] (-) TimerEvent: {}
+[16.986217] (visionnav_interfaces) StdoutLine: {'line': b"Listing '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces'...\n"}
+[16.986721] (visionnav_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/__init__.py'...\n"}
+[16.986836] (visionnav_interfaces) StdoutLine: {'line': b"Listing '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg'...\n"}
+[16.986953] (visionnav_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/__init__.py'...\n"}
+[16.987090] (visionnav_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/visionnav_interfaces/lib/python3.12/site-packages/visionnav_interfaces/msg/_target_offset.py'...\n"}
+[16.992622] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_py.so\n'}
+[16.994052] (visionnav_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/visionnav_interfaces/lib/libvisionnav_interfaces__rosidl_generator_py.so" to ""\n'}
+[16.994369] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_cExport.cmake\n'}
+[16.995367] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[16.996598] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[16.997601] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[16.998861] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_cppExport.cmake\n'}
+[17.000053] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[17.000955] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[17.002188] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[17.003139] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[17.004372] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[17.005467] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[17.006617] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[17.007502] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[17.008744] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[17.009697] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/visionnav_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[17.010895] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_pyExport.cmake\n'}
+[17.012061] (visionnav_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/visionnav_interfaces/share/visionnav_interfaces/cmake/export_visionnav_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[17.017891] (visionnav_interfaces) CommandEnded: {'returncode': 0}
+[17.048805] (visionnav_interfaces) JobEnded: {'identifier': 'visionnav_interfaces', 'rc': 0}
+[17.050259] (-) EventReactorShutdown: {}
