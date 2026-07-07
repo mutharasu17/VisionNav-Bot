@@ -1,1 +1,0 @@
-/workspace/build/visionnav_bot/launch/spawn_robot.launch.py

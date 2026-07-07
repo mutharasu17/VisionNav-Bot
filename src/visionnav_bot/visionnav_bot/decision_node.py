@@ -88,6 +88,7 @@ class DecisionNode(Node):
         # ── Timeout / search mode ────────────────────────────────────────────
         self.last_msg_time = None
         self.timeout = 2.0
+        self.scan_angular = 0.3  # spin speed in rad/s during search mode
         self.timer = self.create_timer(0.1, self.check_timeout)
         self._mode = 'SEARCHING'
 

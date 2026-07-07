@@ -1,1 +1,0 @@
-/workspace/build/visionnav_bot/launch/nav2.launch.py

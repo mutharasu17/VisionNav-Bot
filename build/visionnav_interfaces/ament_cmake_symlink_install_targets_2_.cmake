@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/workspace/build/visionnav_interfaces/rosidl_generator_py/visionnav_interfaces/visionnav_interfaces_s__rosidl_typesupport_c.so" "TARGETS" "visionnav_interfaces_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/visionnav_interfaces")

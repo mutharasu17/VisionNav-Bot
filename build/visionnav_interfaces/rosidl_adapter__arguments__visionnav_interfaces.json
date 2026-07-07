@@ -1,6 +1,0 @@
-{
-  "package_name": "visionnav_interfaces",
-  "non_idl_tuples": [
-    "/workspace/src/visionnav_interfaces:msg/TargetOffset.msg"
-  ]
-}

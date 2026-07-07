@@ -1,1 +1,0 @@
-/workspace/src/visionnav_bot/launch/rviz.launch.py

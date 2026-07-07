@@ -1,0 +1,20 @@
+# macOS system files
+.DS_Store
+
+# ROS2 build/install/log directories
+build/
+install/
+log/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest / Cache files
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ML weights
+yolov8n.pt
